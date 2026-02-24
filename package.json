@@ -1,0 +1,42 @@
+{
+  "name": "sofiadesktop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/main.js",
+"scripts": {
+  "start": "electron .",
+  "build": "electron-builder --win nsis"
+},
+"build": {
+  "appId": "com.sofia.desktop",
+  "productName": "Sofia Desktop",
+  "win": {
+    "target": "nsis"
+  },
+  "publish": [
+    {
+      "provider": "github"
+    }
+  ]
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oscaracastillop/SofiaDesktop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oscaracastillop/SofiaDesktop/issues"
+  },
+  "homepage": "https://github.com/oscaracastillop/SofiaDesktop#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "electron": "^40.6.0",
+    "electron-updater": "^6.8.3",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "electron-builder": "^26.8.1"
+  }
+}
